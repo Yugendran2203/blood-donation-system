@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f7f5f5; color: #222; }
+main { max-width: 640px; margin: auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 0; }
+section { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+form { display: grid; gap: 8px; }
+input, select, button { padding: 10px; font: inherit; border: 1px solid #ccc; border-radius: 6px; }
+input[type="checkbox"] { width: auto; }
+button { background: #b3141d; color: #fff; border: 0; cursor: pointer; }
+button.link { background: none; color: #b3141d; padding-left: 0; }
+.error { color: #b3141d; }
+article { border-top: 1px solid #eee; }
